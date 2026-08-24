@@ -1,0 +1,272 @@
+{
+  "CAMPAIGN": {
+    "HEADER": "Campanhas",
+    "SIDEBAR_TXT": "As mensagens proativas permitem ao cliente enviar mensagens de saída para seus contatos, o que acionaria mais conversas. Clique em <b>Adicionar Campanha</b> para criar uma nova campanha. Também pode editar ou apagar uma campanha existente clicando no botão Editar ou Excluir.",
+    "HEADER_BTN_TXT": {
+      "ONE_OFF": "Criar uma campanha única",
+      "ONGOING": "Criar uma campanha recorrente"
+    },
+    "ADD": {
+      "TITLE": "Criar uma campanha",
+      "DESC": "Mensagens proativas permitem ao cliente enviar mensagens de saída para seus contatos, o que acionaria mais conversas.",
+      "CANCEL_BUTTON_TEXT": "Cancelar",
+      "CREATE_BUTTON_TEXT": "Criar",
+      "FORM": {
+        "TITLE": {
+          "LABEL": "Título",
+          "PLACEHOLDER": "Por favor, digite o título da campanha",
+          "ERROR": "Título é obrigatório"
+        },
+        "SCHEDULED_AT": {
+          "LABEL": "Horário agendado",
+          "PLACEHOLDER": "Por favor insira a hora",
+          "CONFIRM": "Confirmar",
+          "ERROR": "Horário agendado é necessário"
+        },
+        "AUDIENCE": {
+          "LABEL": "Público",
+          "PLACEHOLDER": "Selecionar marcadores dos clientes",
+          "ERROR": "Público é necessário"
+        },
+        "INBOX": {
+          "LABEL": "Selecionar caixa de entrada",
+          "PLACEHOLDER": "Selecionar caixa de entrada",
+          "ERROR": "Caixa de entrada obrigatória"
+        },
+        "MESSAGE": {
+          "LABEL": "Messagem",
+          "PLACEHOLDER": "Por favor, insira a mensagem da campanha",
+          "ERROR": "A mensagem é obrigatória"
+        },
+        "SENT_BY": {
+          "LABEL": "Enviado por",
+          "PLACEHOLDER": "Por favor, selecione o conteúdo da campanha",
+          "ERROR": "Remetente é obrigatório"
+        },
+        "END_POINT": {
+          "LABEL": "URL:",
+          "PLACEHOLDER": "Por favor, insira a URL",
+          "ERROR": "Por favor, insira uma URL válida"
+        },
+        "TIME_ON_PAGE": {
+          "LABEL": "Tempo na página (segundos)",
+          "PLACEHOLDER": "Por favor insira a hora",
+          "ERROR": "Tempo na página é necessário"
+        },
+        "ENABLED": "Ativar campanha",
+        "TRIGGER_ONLY_BUSINESS_HOURS": "Ativar somente durante o horário comercial",
+        "SUBMIT": "Adicionar Campanha"
+      },
+      "API": {
+        "SUCCESS_MESSAGE": "Campanha criada com sucesso",
+        "ERROR_MESSAGE": "Houve um erro. Por favor, tente novamente."
+      }
+    },
+    "DELETE": {
+      "BUTTON_TEXT": "Excluir",
+      "CONFIRM": {
+        "TITLE": "Confirmar exclusão",
+        "MESSAGE": "Você tem certeza que deseja excluir?",
+        "YES": "Sim, excluir ",
+        "NO": "Não, Mantenha "
+      },
+      "API": {
+        "SUCCESS_MESSAGE": "Campanha excluída com sucesso",
+        "ERROR_MESSAGE": "Não foi possível excluir a campanha. Tente novamente mais tarde."
+      }
+    },
+    "EDIT": {
+      "TITLE": "Campanha Editar",
+      "UPDATE_BUTTON_TEXT": "Atualizar",
+      "API": {
+        "SUCCESS_MESSAGE": "Campanha atualizada com sucesso",
+        "ERROR_MESSAGE": "Ocorreu um erro, por favor tente novamente"
+      }
+    },
+    "LIST": {
+      "LOADING_MESSAGE": "Carregando campanhas...",
+      "404": "Não há campanhas criadas para esta caixa de entrada.",
+      "TABLE_HEADER": {
+        "TITLE": "Título",
+        "MESSAGE": "Messagem",
+        "INBOX": "Caixa de Entrada",
+        "STATUS": "SItuação",
+        "SENDER": "Remetente",
+        "URL": "URL:",
+        "SCHEDULED_AT": "Horário agendado",
+        "TIME_ON_PAGE": "Horário(segundos)",
+        "CREATED_AT": "Criado em"
+      },
+      "BUTTONS": {
+        "ADD": "Adicionar",
+        "EDIT": "Alterar",
+        "DELETE": "Excluir"
+      },
+      "STATUS": {
+        "ENABLED": "Ativado",
+        "DISABLED": "Desativado",
+        "COMPLETED": "Concluído",
+        "ACTIVE": "Ativo"
+      },
+      "SENDER": {
+        "BOT": "Bot"
+      }
+    },
+    "ONE_OFF": {
+      "HEADER": "Campanhas únicas",
+      "404": "Não há nenhuma campanha única criada",
+      "INBOXES_NOT_FOUND": "Por favor, crie uma caixa de entrada SMS e comece a adicionar campanhas"
+    },
+    "ONGOING": {
+      "HEADER": "Campanhas recorrentes",
+      "404": "Não há campanhas recorrentes criadas",
+      "INBOXES_NOT_FOUND": "Por favor, crie uma caixa de entrada de website e comece a adicionar campanhas"
+    },
+    "CONFIRM_DELETE": {
+      "API": {
+        "ERROR_MESSAGE": "Ocorreu um erro. Tente novamente.",
+        "SUCCESS_MESSAGE": "Campanha Excluído Com Sucesso"
+      },
+      "CONFIRM": "Excluir",
+      "DESCRIPTION": "A ação de exclusão é permanente e não pode ser revertida.",
+      "TITLE": "Tem certeza que deseja excluir?"
+    },
+    "LIVE_CHAT": {
+      "CARD": {
+        "CAMPAIGN_DETAILS": {
+          "BOT": "Bot",
+          "FROM": "De",
+          "SENT_BY": "Enviado Por",
+          "URL": "Url:"
+        },
+        "STATUS": {
+          "DISABLED": "Desativado",
+          "ENABLED": "Ativado"
+        }
+      },
+      "CREATE": {
+        "CANCEL_BUTTON_TEXT": "Cancelar",
+        "CREATE_BUTTON_TEXT": "Criar",
+        "FORM": {
+          "API": {
+            "ERROR_MESSAGE": "Ocorreu um erro. Tente novamente.",
+            "SUCCESS_MESSAGE": "Campanha de chat ao vivo criada com sucesso"
+          },
+          "BUTTONS": {
+            "CANCEL": "Cancelar",
+            "CREATE": "Criar"
+          },
+          "END_POINT": {
+            "ERROR": "Digite uma URL válida",
+            "LABEL": "URL",
+            "PLACEHOLDER": "Digite a URL"
+          },
+          "INBOX": {
+            "ERROR": "A caixa de entrada é obrigatória",
+            "LABEL": "Selecionar caixa de entrada",
+            "PLACEHOLDER": "Selecionar caixa de entrada"
+          },
+          "MESSAGE": {
+            "ERROR": "Mensagem É Obrigatório",
+            "LABEL": "Mensagem",
+            "PLACEHOLDER": "Digite a mensagem da campanha"
+          },
+          "OTHER_PREFERENCES": {
+            "ENABLED": "Ativar campanha",
+            "TITLE": "Outras preferências",
+            "TRIGGER_ONLY_BUSINESS_HOURS": "Disparar somente em horário comercial"
+          },
+          "SENT_BY": {
+            "ERROR": "O remetente é obrigatório",
+            "LABEL": "Enviado por",
+            "PLACEHOLDER": "Selecione o remetente"
+          },
+          "TIME_ON_PAGE": {
+            "ERROR": "O tempo na página é obrigatório",
+            "LABEL": "Hora na página (segundos)",
+            "PLACEHOLDER": "Digite o tempo"
+          },
+          "TITLE": {
+            "ERROR": "Título É Obrigatório",
+            "LABEL": "Título",
+            "PLACEHOLDER": "Digite o título da campanha"
+          }
+        },
+        "TITLE": "Criar uma campanha de chat ao vivo"
+      },
+      "EDIT": {
+        "FORM": {
+          "API": {
+            "ERROR_MESSAGE": "Ocorreu um erro. Tente novamente.",
+            "SUCCESS_MESSAGE": "Campanha de chat ao vivo atualizada com sucesso"
+          }
+        },
+        "TITLE": "Editar campanha de chat ao vivo"
+      },
+      "EMPTY_STATE": {
+        "SUBTITLE": "Conecte-se com seus clientes usando mensagens proativas. Clique em 'Criar campanha' para começar.",
+        "TITLE": "Nenhuma campanha de chat ao vivo disponível"
+      },
+      "HEADER_TITLE": "Campanhas de chat ao vivo",
+      "NEW_CAMPAIGN": "Criar Campanha"
+    },
+    "SMS": {
+      "CARD": {
+        "CAMPAIGN_DETAILS": {
+          "ON": "Em",
+          "SENT_FROM": "Enviado De"
+        },
+        "STATUS": {
+          "COMPLETED": "Concluída",
+          "SCHEDULED": "Scheduled"
+        }
+      },
+      "CREATE": {
+        "CANCEL_BUTTON_TEXT": "Cancelar",
+        "CREATE_BUTTON_TEXT": "Criar",
+        "FORM": {
+          "API": {
+            "ERROR_MESSAGE": "Ocorreu um erro. Tente novamente.",
+            "SUCCESS_MESSAGE": "Campanha de SMS criada com sucesso"
+          },
+          "AUDIENCE": {
+            "ERROR": "Audience É Obrigatório",
+            "LABEL": "Audience",
+            "PLACEHOLDER": "Selecione as etiquetas de clientes"
+          },
+          "BUTTONS": {
+            "CANCEL": "Cancelar",
+            "CREATE": "Criar"
+          },
+          "INBOX": {
+            "ERROR": "Caixa De Entrada É Obrigatório",
+            "LABEL": "Selecionar Caixa De Entrada",
+            "PLACEHOLDER": "Selecionar Caixa De Entrada"
+          },
+          "MESSAGE": {
+            "ERROR": "Mensagem É Obrigatório",
+            "LABEL": "Mensagem",
+            "PLACEHOLDER": "Digite a mensagem da campanha"
+          },
+          "SCHEDULED_AT": {
+            "ERROR": "O horário agendado é obrigatório",
+            "LABEL": "Scheduled Hora",
+            "PLACEHOLDER": "Selecione a hora"
+          },
+          "TITLE": {
+            "ERROR": "Título É Obrigatório",
+            "LABEL": "Título",
+            "PLACEHOLDER": "Digite o título da campanha"
+          }
+        },
+        "TITLE": "Criar campanha de SMS"
+      },
+      "EMPTY_STATE": {
+        "SUBTITLE": "Lance uma campanha de SMS para alcançar seus clientes diretamente. Envie ofertas ou faça anúncios com facilidade. Clique em 'Criar campanha' para começar.",
+        "TITLE": "Nenhuma campanha de SMS disponível"
+      },
+      "HEADER_TITLE": "Sms Campanhas",
+      "NEW_CAMPAIGN": "Criar Campanha"
+    }
+  }
+}

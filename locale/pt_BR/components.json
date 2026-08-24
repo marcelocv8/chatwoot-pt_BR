@@ -1,0 +1,43 @@
+{
+  "BREADCRUMB": {
+    "ARIA_LABEL": "Breadcrumb"
+  },
+  "COMBOBOX": {
+    "EMPTY_SEARCH_RESULTS": "Nenhum item encontrado para o termo de pesquisa `{searchTerm}`",
+    "EMPTY_STATE": "No Results Found.",
+    "MORE": "+{count} More",
+    "PLACEHOLDER": "Selecionar Um Opção...",
+    "SEARCH_PLACEHOLDER": "Pesquisar..."
+  },
+  "DIALOG": {
+    "BUTTONS": {
+      "CANCEL": "Cancelar",
+      "CONFIRM": "Confirmar"
+    }
+  },
+  "DROPDOWN_MENU": {
+    "EMPTY_STATE": "No Results Found.",
+    "SEARCHING": "Searching...",
+    "SEARCH_PLACEHOLDER": "Pesquisar..."
+  },
+  "LABEL": {
+    "TAG_BUTTON": "Tag"
+  },
+  "PAGINATION_FOOTER": {
+    "CURRENT_PAGE_INFO": "{currentPage} de {totalPages} páginas",
+    "SHOWING": "Exibindo {startItem} - {endItem} de {totalItems} itens"
+  },
+  "PHONE_INPUT": {
+    "DIAL_CODE_ERROR": "Selecione um código de discagem da lista",
+    "ERROR": "O número de telefone deve estar vazio ou no formato E.164",
+    "SEARCH_PLACEHOLDER": "Pesquisar País"
+  },
+  "SWITCH": {
+    "TOGGLE": "Toggle Switch"
+  },
+  "THUMBNAIL": {
+    "AUTHOR": {
+      "NOT_AVAILABLE": "O autor não está disponível"
+    }
+  }
+}

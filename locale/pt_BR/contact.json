@@ -1,0 +1,705 @@
+{
+  "CONTACT_PANEL": {
+    "NOT_AVAILABLE": "Indisponível",
+    "EMAIL_ADDRESS": "Endereço de e-mail",
+    "PHONE_NUMBER": "Número de telefone",
+    "IDENTIFIER": "Identificador",
+    "COPY_SUCCESSFUL": "Copiado para área de transferência com sucesso",
+    "COMPANY": "Empresa",
+    "LOCATION": "Localização",
+    "BROWSER_LANGUAGE": "Idioma do navegador",
+    "CONVERSATION_TITLE": "Detalhes da conversa",
+    "VIEW_PROFILE": "Visualizar Perfil",
+    "BROWSER": "Navegador",
+    "OS": "Sistema Operacional",
+    "INITIATED_FROM": "A partir de",
+    "INITIATED_AT": "Iniciado em",
+    "IP_ADDRESS": "Endereço IP",
+    "CREATED_AT_LABEL": "Criado",
+    "NEW_MESSAGE": "Nova Mensagem",
+    "CONVERSATIONS": {
+      "NO_RECORDS_FOUND": "Não há conversas anteriores associadas a este contato.",
+      "TITLE": "Conversas anteriores"
+    },
+    "LABELS": {
+      "CONTACT": {
+        "TITLE": "Etiquetas de contato",
+        "ERROR": "Falha ao atualizar etiquetas"
+      },
+      "CONVERSATION": {
+        "TITLE": "Marcador da conversa",
+        "ADD_BUTTON": "Adicionar marcador"
+      },
+      "LABEL_SELECT": {
+        "TITLE": "Adicionar marcador",
+        "PLACEHOLDER": "Pesquisar marcador ",
+        "NO_RESULT": "Nenhum rótulo encontrado",
+        "CREATE_LABEL": "Criar etiqueta"
+      }
+    },
+    "MERGE_CONTACT": "Mesclar contatos",
+    "CONTACT_ACTIONS": "Ações de contatos",
+    "MUTE_CONTACT": "Bloquear Contato",
+    "UNMUTE_CONTACT": "Desbloquear Contato",
+    "MUTED_SUCCESS": "Este contato foi bloqueado com sucesso. Você não será notificado por nenhuma conversação futura.",
+    "UNMUTED_SUCCESS": "Este contato foi desbloqueado com sucesso.",
+    "SEND_TRANSCRIPT": "Enviar Transcrição",
+    "EDIT_LABEL": "Alterar",
+    "SIDEBAR_SECTIONS": {
+      "CUSTOM_ATTRIBUTES": "Atributos Personalizados",
+      "CONTACT_LABELS": "Etiquetas de contato",
+      "PREVIOUS_CONVERSATIONS": "Conversas anteriores",
+      "NO_RECORDS_FOUND": "Nenhum atributo encontrado"
+    }
+  },
+  "EDIT_CONTACT": {
+    "BUTTON_LABEL": "Alterar Contato",
+    "TITLE": "Alterar contato",
+    "DESC": "Alterar detalhes do contato"
+  },
+  "CREATE_CONTACT": {
+    "BUTTON_LABEL": "Novo contato",
+    "TITLE": "Criar novo contato",
+    "DESC": "Adicione informações básicas sobre o contato."
+  },
+  "IMPORT_CONTACTS": {
+    "BUTTON_LABEL": "Importar",
+    "TITLE": "Importar Contatos",
+    "DESC": "Importar contatos através de um arquivo CSV.",
+    "DOWNLOAD_LABEL": "Baixar um exemplo de csv.",
+    "FORM": {
+      "LABEL": "Arquivo CSV",
+      "SUBMIT": "Importar",
+      "CANCEL": "Cancelar"
+    },
+    "SUCCESS_MESSAGE": "Você será notificado por e-mail quando a importação estiver concluída.",
+    "ERROR_MESSAGE": "Ocorreu um erro, por favor tente novamente"
+  },
+  "EXPORT_CONTACTS": {
+    "BUTTON_LABEL": "Exportar",
+    "TITLE": "Exportar contatos",
+    "DESC": "Exportar contatos para arquivo CSV.",
+    "SUCCESS_MESSAGE": "Export is in progress, You will be notified via email when export file is ready to dowanlod.",
+    "ERROR_MESSAGE": "Ocorreu um erro, por favor tente novamente",
+    "CONFIRM": {
+      "TITLE": "Exportar contatos",
+      "MESSAGE": "Tem certeza de que deseja exportar todos os contatos?",
+      "FILTERED_MESSAGE": "Tem certeza de que deseja exportar todos os contatos filtrados?",
+      "YES": "Sim, Exportar",
+      "NO": "Não, Cancelar"
+    }
+  },
+  "DELETE_NOTE": {
+    "CONFIRM": {
+      "TITLE": "Confirmar exclusão",
+      "MESSAGE": "Tem certeza que deseja excluir esta nota?",
+      "YES": "Sim, exclua",
+      "NO": "Não, mantenha"
+    }
+  },
+  "DELETE_CONTACT": {
+    "BUTTON_LABEL": "Excluir Contato",
+    "TITLE": "Excluir contato",
+    "DESC": "Excluir detalhes do contato",
+    "CONFIRM": {
+      "TITLE": "Confirmar exclusão",
+      "MESSAGE": "Você tem certeza que deseja excluir ",
+      "YES": "Sim, excluir",
+      "NO": "Não, Mantenha"
+    },
+    "API": {
+      "SUCCESS_MESSAGE": "Contato excluído com sucesso",
+      "ERROR_MESSAGE": "Não foi possível excluir o contato. Por favor, tente novamente mais tarde."
+    }
+  },
+  "CONTACT_FORM": {
+    "FORM": {
+      "SUBMIT": "Enviar",
+      "CANCEL": "Cancelar",
+      "AVATAR": {
+        "LABEL": "Avatar do Contato"
+      },
+      "NAME": {
+        "PLACEHOLDER": "Insira o nome completo do contato",
+        "LABEL": "Nome Completo"
+      },
+      "BIO": {
+        "PLACEHOLDER": "Insira a descrição do contato",
+        "LABEL": "Descrição"
+      },
+      "EMAIL_ADDRESS": {
+        "PLACEHOLDER": "Insira o endereço de e-mail do contato",
+        "LABEL": "Endereço de e-mail",
+        "DUPLICATE": "Esse endereço de e-mail já está sendo usado para outro contato.",
+        "ERROR": "Por favor, insira um endereço de e-mail válido."
+      },
+      "PHONE_NUMBER": {
+        "PLACEHOLDER": "Adicione o número de telefone do contato",
+        "LABEL": "Número de Telefone",
+        "HELP": "O número de telefone deve ser do formato E.164, por exemplo: +5511000000000 [+][código do país][código de área][número de telefone local].",
+        "ERROR": "O número de telefone deve estar vazio ou no formato E.164",
+        "DIAL_CODE_ERROR": "Por favor, selecione um código de discagem da lista",
+        "DUPLICATE": "Este número de telefone está em uso para outro contato."
+      },
+      "LOCATION": {
+        "PLACEHOLDER": "Enter the location of the contact",
+        "LABEL": "Localização"
+      },
+      "COMPANY_NAME": {
+        "PLACEHOLDER": "Digite o nome da empresa",
+        "LABEL": "Nome da empresa"
+      },
+      "COUNTRY": {
+        "PLACEHOLDER": "Digite o nome do país",
+        "LABEL": "Nome do País",
+        "SELECT_PLACEHOLDER": "Selecionar",
+        "REMOVE": "Excluir",
+        "SELECT_COUNTRY": "Selecione o país"
+      },
+      "CITY": {
+        "PLACEHOLDER": "Digite o nome da cidade",
+        "LABEL": "Nome da cidade"
+      },
+      "SOCIAL_PROFILES": {
+        "FACEBOOK": {
+          "PLACEHOLDER": "Digite o nome de usuário do Facebook",
+          "LABEL": "Facebook"
+        },
+        "TWITTER": {
+          "PLACEHOLDER": "Digite o nome de usuário Twitter",
+          "LABEL": "Twitter"
+        },
+        "LINKEDIN": {
+          "PLACEHOLDER": "Digite o nome de usuário do LinkedIn",
+          "LABEL": "LinkedIn"
+        },
+        "GITHUB": {
+          "PLACEHOLDER": "Digite o nome de usuário do Github",
+          "LABEL": "Github"
+        }
+      }
+    },
+    "DELETE_AVATAR": {
+      "API": {
+        "SUCCESS_MESSAGE": "Avatar do contato excluído com sucesso",
+        "ERROR_MESSAGE": "Não foi possível excluir o avatar do contato. Por favor, tente novamente mais tarde."
+      }
+    },
+    "SUCCESS_MESSAGE": "Contato salvo com sucesso",
+    "ERROR_MESSAGE": "Ocorreu um erro, por favor tente novamente"
+  },
+  "NEW_CONVERSATION": {
+    "BUTTON_LABEL": "Iniciar Conversa",
+    "TITLE": "Nova conversa",
+    "DESC": "Iniciar uma nova conversa enviando uma nova mensagem.",
+    "NO_INBOX": "Não foi possível encontrar uma caixa de entrada para iniciar uma nova conversa com este contato.",
+    "FORM": {
+      "TO": {
+        "LABEL": "Para"
+      },
+      "INBOX": {
+        "LABEL": "Caixa de Entrada",
+        "PLACEHOLDER": "Escolher a caixa de entrada de origem",
+        "ERROR": "Selecione uma caixa de entrada"
+      },
+      "SUBJECT": {
+        "LABEL": "Assunto",
+        "PLACEHOLDER": "Assunto",
+        "ERROR": "O assunto não pode estar vazio"
+      },
+      "MESSAGE": {
+        "LABEL": "Messagem",
+        "PLACEHOLDER": "Escreva sua mensagem aqui",
+        "ERROR": "A mensagem não pode estar vazia"
+      },
+      "ATTACHMENTS": {
+        "SELECT": "Selecionar arquivos",
+        "HELP_TEXT": "Arraste e solte arquivos aqui ou selecione arquivos para anexar"
+      },
+      "SUBMIT": "Enviar mensagem",
+      "CANCEL": "Cancelar",
+      "SUCCESS_MESSAGE": "Mensagem enviada!",
+      "GO_TO_CONVERSATION": "Visualizar",
+      "ERROR_MESSAGE": "Não foi possível enviar! Tente novamente"
+    }
+  },
+  "CONTACTS_PAGE": {
+    "HEADER": "Contato",
+    "FIELDS": "Campos de contatos",
+    "SEARCH_BUTTON": "Pesquisar",
+    "SEARCH_INPUT_PLACEHOLDER": "Procurar contatos",
+    "FILTER_CONTACTS": "Filtro",
+    "FILTER_CONTACTS_SAVE": "Salvar filtro",
+    "FILTER_CONTACTS_DELETE": "Excluir filtro",
+    "FILTER_CONTACTS_EDIT": "Editar segmento",
+    "LIST": {
+      "LOADING_MESSAGE": "Carregando contatos...",
+      "404": "Nenhum contato corresponde à sua pesquisa 🔍",
+      "NO_CONTACTS": "Não há contatos disponíveis",
+      "TABLE_HEADER": {
+        "NAME": "Nome",
+        "PHONE_NUMBER": "Número de Telefone",
+        "CONVERSATIONS": "Conversas",
+        "LAST_ACTIVITY": "Última atividade",
+        "CREATED_AT": "Criado em",
+        "COUNTRY": "País/região",
+        "CITY": "Cidade",
+        "SOCIAL_PROFILES": "Social Profiles",
+        "COMPANY": "Empresa",
+        "EMAIL_ADDRESS": "Endereço de e-mail"
+      },
+      "VIEW_DETAILS": "Ver detalhes"
+    }
+  },
+  "CONTACT_PROFILE": {
+    "BACK_BUTTON": "Contato",
+    "LOADING": "Carregando o perfil do contato..."
+  },
+  "REMINDER": {
+    "ADD_BUTTON": {
+      "BUTTON": "Adicionar",
+      "TITLE": "Shift + Enter para criar uma nota"
+    },
+    "FOOTER": {
+      "DUE_DATE": "Data de vencimento",
+      "LABEL_TITLE": "Definir tipo"
+    }
+  },
+  "NOTES": {
+    "FETCHING_NOTES": "Buscando anotações...",
+    "NOT_AVAILABLE": "Não há notas criadas para este contato",
+    "HEADER": {
+      "TITLE": "Observações"
+    },
+    "LIST": {
+      "LABEL": "adicionou uma anotação"
+    },
+    "ADD": {
+      "BUTTON": "Adicionar",
+      "PLACEHOLDER": "Adicionar uma nota",
+      "TITLE": "Shift + Enter para criar uma nota"
+    },
+    "CONTENT_HEADER": {
+      "DELETE": "Excluir anotação"
+    }
+  },
+  "EVENTS": {
+    "HEADER": {
+      "TITLE": "Atividades"
+    },
+    "BUTTON": {
+      "PILL_BUTTON_NOTES": "observações",
+      "PILL_BUTTON_EVENTS": "Eventos",
+      "PILL_BUTTON_CONVO": "conversas"
+    }
+  },
+  "CUSTOM_ATTRIBUTES": {
+    "ADD_BUTTON_TEXT": "Adicionar atributos",
+    "BUTTON": "Criar atributo personalizado",
+    "NOT_AVAILABLE": "Não há atributos personalizados para este contato.",
+    "COPY_SUCCESSFUL": "Copiado para área de transferência com sucesso",
+    "SHOW_MORE": "Mostrar todos os atributos",
+    "SHOW_LESS": "Mostrar menos atributos",
+    "ACTIONS": {
+      "COPY": "Copiar atributo",
+      "DELETE": "Excluir atributo",
+      "EDIT": "Editar atributo"
+    },
+    "ADD": {
+      "TITLE": "Criar atributo personalizado",
+      "DESC": "Adicionar informações personalizadas a este contato."
+    },
+    "FORM": {
+      "CREATE": "Adicionar atributo",
+      "CANCEL": "Cancelar",
+      "NAME": {
+        "LABEL": "Atributos Personalizados",
+        "PLACEHOLDER": "Por exemplo: ID shopify",
+        "ERROR": "Nome de atributo personalizado inválido"
+      },
+      "VALUE": {
+        "LABEL": "Valor do atributo",
+        "PLACEHOLDER": "Eg: 11901 "
+      },
+      "ADD": {
+        "TITLE": "Criar novo atributo ",
+        "SUCCESS": "Atributo adicionado com sucesso",
+        "ERROR": "Não foi possível adicionar o atributo. Por favor, tente mais tarde"
+      },
+      "UPDATE": {
+        "SUCCESS": "Atributo atualizado com sucesso",
+        "ERROR": "Não foi possível atualizar o atributo. Por favor, tente mais tarde"
+      },
+      "DELETE": {
+        "SUCCESS": "Atributo excluído com sucesso",
+        "ERROR": "Não foi possível excluir o atributo. Por favor, tente mais tarde"
+      },
+      "ATTRIBUTE_SELECT": {
+        "TITLE": "Adicionar atributos",
+        "PLACEHOLDER": "Procurar atributos",
+        "NO_RESULT": "Nenhum atributo encontrado"
+      },
+      "ATTRIBUTE_TYPE": {
+        "LIST": {
+          "PLACEHOLDER": "Selecione o valor",
+          "SEARCH_INPUT_PLACEHOLDER": "Pesquisar valor",
+          "NO_RESULT": "Nenhum resultado encontrado"
+        }
+      }
+    },
+    "VALIDATIONS": {
+      "REQUIRED": "Um valor válido é obrigatório",
+      "INVALID_URL": "URL inválida",
+      "INVALID_INPUT": "Campo inválido"
+    }
+  },
+  "MERGE_CONTACTS": {
+    "TITLE": "Mesclar contatos",
+    "DESCRIPTION": "Mescle contatos para combinar dois perfis em um, incluindo todos os atributos e conversas. Em caso de conflito, os atributos do contato principal terão prioridade.",
+    "PRIMARY": {
+      "TITLE": "Contato principal",
+      "HELP_LABEL": "Para ser excluído"
+    },
+    "PARENT": {
+      "TITLE": "Contato para mesclar",
+      "PLACEHOLDER": "Procurar um contato",
+      "HELP_LABEL": "Para ser mantido"
+    },
+    "SUMMARY": {
+      "TITLE": "Sumário",
+      "DELETE_WARNING": "Contato de <strong>{primaryContactName}</strong> será excluído.",
+      "ATTRIBUTE_WARNING": "Detalhes de contato de <strong>{primaryContactName}</strong> serão copiados para <strong>{parentContactName}</strong>."
+    },
+    "SEARCH": {
+      "ERROR_MESSAGE": "Não foi possível pesquisar contatos. Tente novamente.",
+      "ERROR": "Não foi possível pesquisar contatos. Tente novamente."
+    },
+    "FORM": {
+      "SUBMIT": " Mesclar contatos",
+      "CANCEL": "Cancelar",
+      "CHILD_CONTACT": {
+        "ERROR": "Selecione um contato filho para mesclar"
+      },
+      "SUCCESS_MESSAGE": "Contato mesclado com sucesso",
+      "ERROR_MESSAGE": "Não foi possível mesclar contatos, tente novamente!"
+    },
+    "DROPDOWN_ITEM": {
+      "ID": "(ID: {identifier})"
+    }
+  },
+  "COMPOSE_NEW_CONVERSATION": {
+    "CONTACT_SEARCH": {
+      "ERROR_MESSAGE": "Não foi possível concluir a pesquisa. Tente novamente."
+    },
+    "FORM": {
+      "ACTION_BUTTONS": {
+        "DISCARD": "Discard",
+        "SEND": "Enviar ({keyCode})"
+      },
+      "CONTACT_SELECTOR": {
+        "CONTACT_CREATING": "Criando Contato...",
+        "LABEL": "Para:",
+        "TAG_INPUT_PLACEHOLDER": "Pesquise um contato por nome, e-mail ou telefone"
+      },
+      "EMAIL_OPTIONS": {
+        "BCC_BUTTON": "Bcc",
+        "BCC_LABEL": "Bcc:",
+        "BCC_PLACEHOLDER": "Pesquise um contato pelo endereço de e-mail",
+        "CC_LABEL": "Cc:",
+        "CC_PLACEHOLDER": "Pesquise um contato pelo endereço de e-mail",
+        "SUBJECT_LABEL": "Subject :",
+        "SUBJECT_PLACEHOLDER": "Digite o assunto do e-mail aqui"
+      },
+      "ERROR_MESSAGE": "Ocorreu um erro ao criar a conversa. Tente novamente mais tarde.",
+      "GO_TO_CONVERSATION": "Visualizar",
+      "INBOX_SELECTOR": {
+        "BUTTON": "Show Caixas De Entrada",
+        "LABEL": "Via:"
+      },
+      "MESSAGE_EDITOR": {
+        "PLACEHOLDER": "Escreva sua mensagem aqui..."
+      },
+      "NO_INBOX_ALERT": "Não há caixas de entrada disponíveis para iniciar uma conversa com este contato.",
+      "SUCCESS_MESSAGE": "A mensagem foi enviada com sucesso!",
+      "WHATSAPP_OPTIONS": {
+        "EMPTY_STATE": "No Templates Found",
+        "LABEL": "Selecionar Template",
+        "SEARCH_PLACEHOLDER": "Pesquisar Templates",
+        "TEMPLATE_PARSER": {
+          "BACK": "Go Voltar",
+          "SEND_MESSAGE": "Enviar Mensagem",
+          "TEMPLATE_NAME": "WhatsApp Template: {templateName}",
+          "VARIABLES": "Variables"
+        }
+      }
+    }
+  },
+  "CONTACTS_LAYOUT": {
+    "CARD": {
+      "EDIT_DETAILS_FORM": {
+        "ERROR_MESSAGE": "Não foi possível atualizar o contato. Tente novamente mais tarde.",
+        "FORM": {
+          "BIO": {
+            "PLACEHOLDER": "Enter O Bio"
+          },
+          "CITY": {
+            "PLACEHOLDER": "Digite o nome da cidade"
+          },
+          "COMPANY_NAME": {
+            "PLACEHOLDER": "Digite o nome da empresa"
+          },
+          "COUNTRY": {
+            "PLACEHOLDER": "Selecionar País"
+          },
+          "EMAIL_ADDRESS": {
+            "DUPLICATE": "Este endereço de e-mail já está em uso por outro contato.",
+            "PLACEHOLDER": "Digite o endereço de e-mail"
+          },
+          "FIRST_NAME": {
+            "PLACEHOLDER": "Digite o primeiro nome"
+          },
+          "LAST_NAME": {
+            "PLACEHOLDER": "Digite o sobrenome"
+          },
+          "PHONE_NUMBER": {
+            "DUPLICATE": "Este número de telefone já está em uso por outro contato.",
+            "PLACEHOLDER": "Digite o número de telefone"
+          }
+        },
+        "SUCCESS_MESSAGE": "Contato atualizado com sucesso",
+        "TITLE": "Editar Contato Detalhes",
+        "UPDATE_BUTTON": "Atualizar contato"
+      },
+      "OF": "De",
+      "SOCIAL_MEDIA": {
+        "FORM": {
+          "FACEBOOK": {
+            "PLACEHOLDER": "Adicionar Facebook"
+          },
+          "GITHUB": {
+            "PLACEHOLDER": "Adicionar Github"
+          },
+          "INSTAGRAM": {
+            "PLACEHOLDER": "Adicionar Instagram"
+          },
+          "LINKEDIN": {
+            "PLACEHOLDER": "Adicionar LinkedIn"
+          },
+          "TWITTER": {
+            "PLACEHOLDER": "Adicionar Twitter"
+          }
+        },
+        "TITLE": "Editar Social Links"
+      },
+      "VIEW_DETAILS": "Visualizar Detalhes"
+    },
+    "DETAILS": {
+      "AVATAR": {
+        "DELETE": {
+          "ERROR_MESSAGE": "Não foi possível excluir o avatar. Tente novamente mais tarde.",
+          "SUCCESS_MESSAGE": "Avatar excluído com sucesso"
+        },
+        "UPLOAD": {
+          "ERROR_MESSAGE": "Não foi possível enviar o avatar. Tente novamente mais tarde.",
+          "SUCCESS_MESSAGE": "Avatar enviado com sucesso"
+        }
+      },
+      "CREATED_AT": "Criado {date}",
+      "DELETE_CONTACT": "Excluir Contato",
+      "DELETE_CONTACT_DESCRIPTION": "Excluir este contato permanentemente. Esta ação é irreversível",
+      "DELETE_DIALOG": {
+        "API": {
+          "ERROR_MESSAGE": "Não foi possível excluir o contato. Tente novamente mais tarde.",
+          "SUCCESS_MESSAGE": "Contato excluído com sucesso"
+        },
+        "CONFIRM": "Yes, Excluir",
+        "DESCRIPTION": "Tem certeza de que deseja excluir este contato {contactName}?",
+        "TITLE": "Confirmar Deletion"
+      },
+      "LAST_ACTIVITY": "Last Ativo {date}"
+    },
+    "EMPTY_STATE": {
+      "BUTTON_LABEL": "Adicionar Contato",
+      "LIST_EMPTY_STATE_TITLE": "Nenhum contato disponível nesta visualização 📋",
+      "SEARCH_EMPTY_STATE_TITLE": "Nenhum contato corresponde à sua pesquisa 🔍",
+      "SUBTITLE": "Comece a adicionar novos contatos clicando no botão abaixo",
+      "TITLE": "Nenhum contato encontrado nesta conta"
+    },
+    "FILTER": {
+      "ACTIVE_FILTERS": {
+        "CLEAR_FILTERS": "Clear Filtros",
+        "MORE_FILTERS": "+ {count} filtros adicionais"
+      },
+      "BLOCKED": "Blocked",
+      "BLOCKED_FALSE": "False",
+      "BLOCKED_TRUE": "True",
+      "BUTTONS": {
+        "ADD_FILTER": "Adicionar Filtro",
+        "APPLY_FILTERS": "Apply Filtros",
+        "CLEAR_FILTERS": "Clear Filtros",
+        "UPDATE_SEGMENT": "Update Segment"
+      },
+      "CITY": "City",
+      "COUNTRY": "País",
+      "CREATED_AT": "Criado At",
+      "EDIT_SEGMENT": "Editar Segment",
+      "EMAIL": "E-mail",
+      "IDENTIFIER": "Identifier",
+      "LAST_ACTIVITY": "Last Atividade",
+      "NAME": "Nome",
+      "PHONE_NUMBER": "Número De Telefone",
+      "REFERER_LINK": "Referer Link",
+      "SEGMENT": {
+        "INPUT_PLACEHOLDER": "Digite o nome do segmento",
+        "LABEL": "Segment Nome"
+      },
+      "TITLE": "Filtro Contatos"
+    },
+    "HEADER": {
+      "ACTIONS": {
+        "CONTACT_CREATION": {
+          "ADD_CONTACT": "Adicionar Contato",
+          "EMAIL_ADDRESS_DUPLICATE": "Este endereço de e-mail já está em uso por outro contato.",
+          "ERROR_MESSAGE": "Não foi possível salvar o contato. Tente novamente mais tarde.",
+          "EXPORT_CONTACT": "Exportar Contatos",
+          "IMPORT_CONTACT": "Importar Contatos",
+          "PHONE_NUMBER_DUPLICATE": "Este número de telefone já está em uso por outro contato.",
+          "SAVE_CONTACT": "Salvar Contato",
+          "SUCCESS_MESSAGE": "Contato salvo com sucesso"
+        },
+        "EXPORT_CONTACT": {
+          "CONFIRM": "Exportar",
+          "DESCRIPTION": "Exporte rapidamente um arquivo CSV com detalhes completos dos seus contatos",
+          "ERROR_MESSAGE": "Ocorreu um erro, tente novamente",
+          "SUCCESS_MESSAGE": "A exportação está em andamento. Você será notificado por e-mail quando o arquivo estiver pronto para download.",
+          "TITLE": "Exportar Contatos"
+        },
+        "FILTERS": {
+          "CREATE_SEGMENT": {
+            "CONFIRM": "Salvar Filtro",
+            "ERROR": "Digite um nome válido",
+            "ERROR_MESSAGE": "Não foi possível salvar o filtro. Tente novamente mais tarde.",
+            "LABEL": "Nome",
+            "PLACEHOLDER": "Digite o nome do filtro",
+            "SUCCESS_MESSAGE": "Filtro salvo com sucesso",
+            "TITLE": "Deseja salvar este filtro?"
+          },
+          "DELETE_SEGMENT": {
+            "CANCEL": "No, Cancelar",
+            "CONFIRM": "Yes, Excluir",
+            "DESCRIPTION": "Tem certeza de que deseja excluir este filtro?",
+            "ERROR_MESSAGE": "Não foi possível excluir o filtro. Tente novamente mais tarde.",
+            "SUCCESS_MESSAGE": "Filtro excluído com sucesso",
+            "TITLE": "Confirmar Deletion"
+          }
+        },
+        "IMPORT_CONTACT": {
+          "CANCEL": "Cancelar",
+          "CHANGE": "Change",
+          "CHOOSE_FILE": "Escolher Arquivo",
+          "DESCRIPTION": "Importe contatos por meio de um arquivo CSV.",
+          "DOWNLOAD_LABEL": "Baixar um CSV de exemplo.",
+          "ERROR_MESSAGE": "Ocorreu um erro, tente novamente",
+          "IMPORT": "Importar",
+          "LABEL": "Csv Arquivo:",
+          "SUCCESS_MESSAGE": "Você será notificado por e-mail quando a importação for concluída.",
+          "TITLE": "Importar Contatos"
+        },
+        "ORDER": {
+          "LABEL": "Ordering",
+          "OPTIONS": {
+            "ASCENDING": "Ascending",
+            "DESCENDING": "Descending"
+          }
+        },
+        "SORT_BY": {
+          "LABEL": "Sort Por",
+          "OPTIONS": {
+            "CITY": "City",
+            "COMPANY": "Company",
+            "COUNTRY": "País",
+            "CREATED_AT": "Criado At",
+            "EMAIL": "E-mail",
+            "LAST_ACTIVITY": "Last Atividade",
+            "NAME": "Nome",
+            "PHONE_NUMBER": "Número De Telefone"
+          }
+        }
+      },
+      "BREADCRUMB": {
+        "CONTACTS": "Contatos"
+      },
+      "MESSAGE_BUTTON": "Mensagem",
+      "SEARCH_PLACEHOLDER": "Pesquisar...",
+      "SEARCH_TITLE": "Pesquisar Contatos",
+      "SEND_MESSAGE": "Enviar Mensagem",
+      "TITLE": "Contatos"
+    },
+    "PAGINATION_FOOTER": {
+      "SHOWING": "Exibindo {startItem} - {endItem} de {totalItems} contatos"
+    },
+    "SIDEBAR": {
+      "ATTRIBUTES": {
+        "API": {
+          "DELETE_ERROR": "Não foi possível excluir o atributo. Tente novamente mais tarde",
+          "DELETE_SUCCESS_MESSAGE": "Atributo excluído com sucesso",
+          "SUCCESS_MESSAGE": "Atributo atualizado com sucesso",
+          "UPDATE_ERROR": "Não foi possível atualizar o atributo. Tente novamente mais tarde"
+        },
+        "EMPTY_STATE": "Não há atributos personalizados de contato disponíveis nesta conta. Você pode criar um atributo personalizado em configurações.",
+        "NO": "No",
+        "NO_ATTRIBUTES": "No Atributos Found",
+        "SEARCH_PLACEHOLDER": "Pesquisar Para Atributos",
+        "TRIGGER": {
+          "INPUT": "Enter Valor",
+          "SELECT": "Selecionar Valor"
+        },
+        "UNUSED_ATTRIBUTES": "{count} atributo usado | {count} atributos não usados",
+        "VALIDATIONS": {
+          "INVALID_DATE": "Invalid Data",
+          "INVALID_INPUT": "Invalid Input",
+          "INVALID_NUMBER": "Invalid Number",
+          "INVALID_URL": "Invalid URL",
+          "REQUIRED": "Um valor válido é obrigatório"
+        },
+        "YES": "Yes"
+      },
+      "HISTORY": {
+        "EMPTY_STATE": "Não há conversas anteriores associadas a este contato"
+      },
+      "MERGE": {
+        "BUTTONS": {
+          "CANCEL": "Cancelar",
+          "CONFIRM": "Merge Contato"
+        },
+        "DESCRIPTION": "Combine dois perfis em um só, incluindo todos os atributos e conversas. Em caso de conflito, os atributos do contato principal terão precedência.",
+        "EMPTY_STATE": "No Contatos Found",
+        "ERROR_MESSAGE": "Não foi possível mesclar os contatos, tente novamente!",
+        "IS_SEARCHING": "Searching...",
+        "PARENT": "A ser mesclado",
+        "PARENT_HELP_LABEL": "A ser excluído",
+        "PLACEHOLDER": "Pesquisar contato principal",
+        "PRIMARY": "Primary Contato",
+        "PRIMARY_HELP_LABEL": "A ser salvo",
+        "PRIMARY_REQUIRED_ERROR": "Selecione um contato para mesclar antes de prosseguir",
+        "SEARCH_ERROR_MESSAGE": "Não foi possível pesquisar contatos. Tente novamente mais tarde.",
+        "SEARCH_PLACEHOLDER": "Pesquisar um contato",
+        "SUCCESS_MESSAGE": "Contato mesclado com sucesso",
+        "TITLE": "Merge Contato"
+      },
+      "NOTES": {
+        "EMPTY_STATE": "Não há notas associadas a este contato. Você pode adicionar uma nota digitando na caixa acima.",
+        "PLACEHOLDER": "Adicionar Um Note",
+        "SAVE": "Salvar Note",
+        "WROTE": "Wrote",
+        "YOU": "Você"
+      },
+      "TABS": {
+        "ATTRIBUTES": "Atributos",
+        "HISTORY": "History",
+        "MERGE": "Merge",
+        "NOTES": "Notes"
+      }
+    }
+  }
+}
